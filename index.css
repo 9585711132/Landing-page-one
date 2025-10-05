@@ -1,0 +1,564 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family:"Volkhov", serif;
+    line-height: 1.6rem;
+    color: #333;
+}
+.head{
+    background: white;
+    color: #333;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+.head-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    padding: 25px 50px;
+}
+.head-menu{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-content: center;
+    gap: 4rem;
+}
+.head-menu a{
+    text-decoration: none;
+    color: #333;
+}
+.head-menu :hover{
+    color: rgb(252, 128, 66);
+}
+.hero{
+    height: 100vh;
+    padding: 100px 0;
+    background-color: white;
+
+}
+.hero-content {
+    display: flex;
+    width: 100%;   
+}
+.hero-info {
+    width: 50%;
+    padding: 25px 150px;
+    align-content: center;
+    text-align: justify;
+    font-size: 1rem;
+
+}
+.hero-info p {
+    padding: 20px 0;
+    line-height: 1.5rem;
+}
+.hero-info a{
+    text-decoration: none;
+    background-color: rgb(253, 253, 252);
+    color: rgb(252, 128, 66);
+    padding: 15px 10px;
+}
+.hero-info  a:hover{
+    color: orange; 
+    border: 10px 15px;  
+}
+.hero-image {
+    width: 50%;
+}
+.hero-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+.container-nav {
+    padding: 50px 100px;
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    box-shadow: 0 1px 5px rgb(240, 229, 229);
+}
+.form-hero {
+    background-color: whitesmoke;
+    display: flex;
+    gap: 4rem;
+    padding: 50px 50px;
+    border-radius: 10px;
+}
+.cta-button {
+    text-decoration: none;
+    color: white;
+    background-color: rgb(252, 128, 66);
+    padding: 10px 30px;
+    border-radius: 4px;
+    border: 1px solid rgb(252, 128, 66);
+    cursor: pointer;
+}
+.cta-button:hover {
+   color: white;
+}
+.about {
+    background-color: rgb(233, 242, 245);
+    padding: 50px 50px;
+}
+.about-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+}
+.about-content h1 {
+    font-weight: bold;
+    font-size: 50px;
+    padding: 20px 100px;
+}
+.about-sub h6 {
+    font-weight: lighter;
+}
+.about-sub {
+    display: flex;
+    align-items: center;
+    padding: 20px 100px;
+    justify-content: center;
+    font-weight: lighter;
+}
+.about-image {
+    display: flex;
+    gap: 2rem;
+    padding: 0 150px;
+    margin-top: 20px;
+}
+
+.about-card {
+    background-color: white;
+    border: 10px solid white;
+    overflow: hidden;
+    flex: 1;
+    border-radius: 2px;
+    box-shadow: 0 20px 20px #323131;
+}
+
+.about-card p {
+    font-weight: bold;
+}
+.about-card h6 {
+    font-weight: lighter;
+}
+.Destination-cont {
+    display: flex;
+    flex-direction: column;
+}
+.Destination-content {
+    background-color: white;
+}
+.Destination-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 50px;
+    margin-top: 50px;
+}
+.Destination-info h1 {
+    font-weight: bold;
+    font-size: 50px;
+    padding: 20px 0;
+}
+.Destination-info p {
+    display: grid;
+    align-content: center;
+    justify-content: center;
+}
+.packages-card {
+    display: flex;
+    padding: 20px 100px;
+    gap: 1rem;
+    background-color: white;
+}
+.packages-info {
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid rgb(240, 229, 229);
+    width: 100%;
+    height: 50%;
+}
+.packages-info:hover {
+    color: rgb(3, 3, 3);
+    box-shadow: gray;
+    box-shadow: 0 20px 40px #323131;
+}
+.packages-info img {
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+.packages {
+    display: flex;
+    gap: 10rem;
+    margin: 10px 20px;
+}
+.packages p {
+    font-weight: bold;
+}
+.price {
+    color: red;
+    background-color: rgb(246 228 228);
+    border: 1px solid rgb(240, 229, 229);
+    border-radius: 4px;
+    padding: 0px 4px;
+}
+.plan-content {
+    background-color: white;
+
+}
+.plan-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 150px;
+    margin-top: 50px;
+}
+.plan-title h1 {
+    font-weight: bold;
+    font-size: 50px;
+    padding: 40px 0;
+}
+.plan-title p {
+    display: grid;
+    align-content: center;
+    justify-content: center;
+}
+.plan-package {
+    display: flex;
+    padding: 30px 250px;
+    gap: 2rem;
+}
+.plan-info {
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid rgb(240, 229, 229);
+    overflow: hidden;
+    width: 100%;
+    height: 50%;
+}
+.plan-info {
+    font-weight: 100;
+}
+.plan-info img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin-bottom: 30px;
+}
+.plan-info:hover {
+    color: rgb(3, 3, 3);
+    box-shadow: gray;
+    box-shadow: 0 20px 40px #323131;
+}
+.detail-cont {
+    padding: 10px 20px;
+}
+.plan-detail {
+    display: flex;
+    gap: 7rem;
+    font-weight: bold;
+}
+.plan-valid {
+    display: flex;
+    gap: 9rem;
+    font-weight: lighter;
+    color: gray;
+}
+.client-content {
+    display: flex;
+    padding: 50px 150px;
+    gap: 4rem;
+    width: 100%;
+    background-color: rgb(233, 242, 245);
+}
+.client-info {
+    width: 50%;
+    align-items: center;
+}
+.client-info {
+    width: 50%;
+}
+.client-info h1 {
+    font-weight: bold;
+    font-size: 30px;
+    padding: 2px 0;
+}
+.client-info p {
+    padding: 20px 0;
+}
+.blog-content {
+    background-color: white;
+}
+.blog-title {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.blog-card {
+    display: flex;
+    padding: 30px 250px;
+    gap: 2rem;
+    margin-bottom: 100px;
+}
+.blog-infor {
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid rgb(240, 229, 229);
+    overflow: hidden;
+    width: 100%;
+    height: 25%;
+    font-family: "Poppins", sans-serif;
+}
+.blog-infor img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+.blog-infor:hover {
+    color: rgb(3, 3, 3);
+    box-shadow: gray;
+    box-shadow: 0 20px 40px #323131;
+}
+.blog-infor h5 {
+    font-weight: bold;
+}
+.blog-infor h6 {
+    color: gray;
+    font-weight: lighter;
+}
+.blog-detial {
+    padding: 5px 20px;
+}
+.subscribe-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.subscribe-title{
+    padding: 50px 350px;
+}
+.subscribe-content {
+    background-color: rgb(252, 128, 66);
+    border-radius: 10px;
+    padding: 50px;
+}
+.subscribe-info h1 {
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px 20px;
+    color: white;
+}
+.subscribe-info label {
+    padding: 20px;
+    position: relative;
+}
+.subscribe-info input {
+    border: 1px solid gray;
+    padding: 10px;
+    width: 500px;
+}
+.subscribe-info button {
+    border: none;
+    background-color: white;
+    color:rgb(252, 128, 66);
+    position: absolute;
+    padding: 10px;
+    cursor: pointer;
+}
+.subscribe-button:hover {
+    color: white;
+    background-color: rgb(252, 128, 66);
+    box-shadow: wheat;
+}
+.login-button {
+    padding: 10px 30px;
+    background-color: white;
+    color: rgb(252, 128, 66);
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+.sign-button {
+    padding: 10px 30px;
+    background-color: rgb(252, 128, 66);
+    color: white;
+    border-radius: 4px;
+    border: 1px solid rgb(252, 128, 66);  
+    font-size: 15px;
+    cursor: pointer;
+}
+.login-button:hover {
+    color: white;
+    background-color: rgb(252, 128, 66);
+    box-shadow: gray;
+}
+.sign-button:hover {
+    color: rgb(252, 128, 66);
+    background-color: white;
+    box-shadow: gray;
+}
+.footer {
+    display: flex;
+    padding: 50px 100px;
+    justify-content: space-evenly;
+}
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.footer-brand h6 {
+    font-weight: lighter;
+}
+.footer-info {
+    display: flex;
+    gap: 4rem;
+}
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.footer-contact h5 {
+    font-weight: lighter;
+}
+.Copyright {
+    display: flex;
+    gap: 30rem;
+    padding:10px 100px;
+    justify-content: center;
+    border-top: 1px solid #333;
+    font-weight: lighter;
+    color: gray;
+}
+.footer-content {
+    display: flex;
+    Flex-direction: column;
+    padding: 0 200px;
+}
+.head-selection {
+    display: flex;
+    gap: 10rem;
+    justify-content: center;
+    align-items: center;
+}
+.selection-area {
+    gap: 2rem;
+}
+.selection-area h6 {
+    color: gray;
+}
+.selection-area p {
+    font-weight:bold;
+}
+
+@media (max-width: 768px) {
+    .head-menu {
+        gap: 1rem;
+    }
+    .head-navbar {
+        padding: 15px 10px;
+    }
+    .container-nav {
+        padding: 30px 25px;
+    }
+    .head-selection {
+        padding: 15px 10px;
+        gap: 50px
+    }
+    .selection-area h6 {
+        color: gray;
+    }
+    .hero-info {
+        padding: 0px 15px;
+    }
+    .hero {
+        height: 100vw;
+    }
+    .about {
+        padding: 50px 0px;
+    }
+    .about-image {
+        padding: 10px 15px;
+        gap: 1rem;
+    }
+    .Destination-info {
+        padding: 20px 0px;
+    }
+    .packages-card {
+        padding: 20px 250px;
+        display: flex;
+        flex-direction: column;
+    }
+    .packages {
+        gap: 8rem;
+        margin: 10px 10px;
+    }
+    .plan-title {
+        padding: 20px 75px;
+    }
+    .plan-title {
+        padding: 0 50px;
+    }
+    .plan-package {
+        padding: 30px 50px;
+    }
+    .detail-cont{
+        padding:0 10px;
+    }
+    .plan-detail {
+        gap: 1rem;
+    }
+    .plan-valid {
+        gap: 4rem;
+    }
+    .blog-card {
+        padding: 10px 20px;
+        margin-bottom: 50px;
+        gap: 2rem;
+    }
+    .blog-card {
+        padding: 0 10px;
+    }
+    .blog-title {
+        padding: 20px 0;
+        margin-bottom: 0px;
+    }
+    .client-content {
+        padding: 10px 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+    .subscribe-title {
+        padding: 0 30px;
+    }
+    .subscribe-info label {
+        padding: 0 10px;
+    }
+    .footer-content {
+        padding: 0px 0px;
+    }
+    .footer {
+        padding: 50px 10px;
+    }
+    .Copyright {
+        gap: 20rem;
+        padding: 5px 10px;
+        color: gray;
+    }
+}
